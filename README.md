@@ -1,24 +1,12 @@
 <div align="center">
 
-# Celvin
+![Celvin](identity.gif)
 
-**Kreator Konten & AI Agent Operator — Tasikmalaya, Indonesia (WIB)**
+![Lagi Fokus Ke](fokus.gif)
 
-*Pretending to be a developer, letting my agents do the work.*
+![Quote](quote.gif)
 
 </div>
-
-## Tentang Saya
-
-Saya Celvin, kreator konten dari Tasikmalaya. Kerja harian saya clipper campaign brand, konten outfit affiliate, dan ngurus toko online — dibantu AI agent yang saya arahkan kayak tim kecil: ada yang riset, ada yang QC, ada yang jadwalin upload. Saya yang mutusin, agent yang ngerjain.
-
-— Celvin
-
-## Lagi Fokus Ke
-
-| 🎬 Clipper Campaign | 👗 Outfit Affiliate | 🛒 Toko Online | 🤖 AI Agent |
-| --- | --- | --- | --- |
-| Klip podcast & brand, 2x sehari | Shopee, TikTok, YouTube Shorts | Fashion muslim, beres-beres toko | Skill & otomasi kerja harian |
 
 ## Skill Agent Buatan Saya
 
@@ -28,8 +16,6 @@ Saya Celvin, kreator konten dari Tasikmalaya. Kerja harian saya clipper campaign
 - [Recurring Browser Batches](https://github.com/vnx07encrypt/muse-skill-recurring-browser-batches) — batch terjadwal dengan laporan saldo
 
 ## Prinsip
-
-> Konsisten kecil tiap hari lebih penting daripada sekali besar.
 
 - Gratis dulu, bayar belakangan kalau memang perlu
 - Cek aturan resmi platform sebelum jalan
