@@ -1,6 +1,6 @@
 <div align="center">
 
-![Celvin Dewantara](identity.gif)
+![Celvin Dewantara](identity-dewantara.gif)
 
 ![Lagi Fokus Ke](fokus.gif)
 
