@@ -1,6 +1,6 @@
 <div align="center">
 
-![Celvin](identity.gif)
+![Celvin Dewantara](identity.gif)
 
 ![Lagi Fokus Ke](fokus.gif)
 
@@ -14,6 +14,9 @@
 - [Mirror Selfie Outfit Video](https://github.com/vnx07encrypt/muse-skill-mirror-selfie-outfit-video) — prompt satu kali jadi, pin atasan + bawahan
 - [Marketplace Seller Shop Cleanup](https://github.com/vnx07encrypt/muse-skill-marketplace-seller-shop-cleanup) — beres-beres toko dengan izin bertahap
 - [Recurring Browser Batches](https://github.com/vnx07encrypt/muse-skill-recurring-browser-batches) — batch terjadwal dengan laporan saldo
+- [AI Stream Clipper](https://github.com/vnx07encrypt/muse-skill-ai-stream-clipper) — potong podcast panjang jadi klip vertikal
+- [Video Master](https://github.com/vnx07encrypt/muse-skill-muse-video-master) — hook, prompt, dan QC video pendek
+- [Stickman Animation](https://github.com/vnx07encrypt/muse-skill-stickman-animation) — animasi stickman pakai kode
 
 ## Prinsip
 
