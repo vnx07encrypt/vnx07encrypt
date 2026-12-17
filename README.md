@@ -1,28 +1,28 @@
 <div align="center">
 
-![Celvin Dewantara](identity-dewantara.gif)
+![Celvin Dewantara](identity-en.gif)
 
-![Lagi Fokus Ke](fokus.gif)
+![Currently Into](fokus-en.gif)
 
-![Quote](quote.gif)
+![Quote](quote-en.gif)
 
 </div>
 
-## Skill Agent Buatan Saya
+## Agent Skills I Built
 
-- [Brand Clip Campaigns](https://github.com/vnx07encrypt/muse-skill-brand-clip-campaigns) — vetting campaign, QC bahan, submit sesuai brief
-- [Mirror Selfie Outfit Video](https://github.com/vnx07encrypt/muse-skill-mirror-selfie-outfit-video) — prompt satu kali jadi, pin atasan + bawahan
-- [Marketplace Seller Shop Cleanup](https://github.com/vnx07encrypt/muse-skill-marketplace-seller-shop-cleanup) — beres-beres toko dengan izin bertahap
-- [Recurring Browser Batches](https://github.com/vnx07encrypt/muse-skill-recurring-browser-batches) — batch terjadwal dengan laporan saldo
-- [AI Stream Clipper](https://github.com/vnx07encrypt/muse-skill-ai-stream-clipper) — potong podcast panjang jadi klip vertikal
-- [Video Master](https://github.com/vnx07encrypt/muse-skill-muse-video-master) — hook, prompt, dan QC video pendek
-- [Stickman Animation](https://github.com/vnx07encrypt/muse-skill-stickman-animation) — animasi stickman pakai kode
+- [Brand Clip Campaigns](https://github.com/vnx07encrypt/muse-skill-brand-clip-campaigns) — campaign vetting, footage QC, brief-compliant submission
+- [Mirror Selfie Outfit Video](https://github.com/vnx07encrypt/muse-skill-mirror-selfie-outfit-video) — one-shot prompts, pin top and bottom together
+- [Marketplace Seller Shop Cleanup](https://github.com/vnx07encrypt/muse-skill-marketplace-seller-shop-cleanup) — shop cleanup with staged consent
+- [Recurring Browser Batches](https://github.com/vnx07encrypt/muse-skill-recurring-browser-batches) — scheduled batches with balance reports
+- [AI Stream Clipper](https://github.com/vnx07encrypt/muse-skill-ai-stream-clipper) — long podcasts into vertical clips
+- [Video Master](https://github.com/vnx07encrypt/muse-skill-muse-video-master) — hooks, prompts, and short-video QC
+- [Stickman Animation](https://github.com/vnx07encrypt/muse-skill-stickman-animation) — stickman animation from code
 
-## Prinsip
+## Principles
 
-- Gratis dulu, bayar belakangan kalau memang perlu
-- Cek aturan resmi platform sebelum jalan
-- Satu akun, satu identitas bersih
+- Free first, pay later only if it is truly needed
+- Check the platform's official rules before running
+- One account, one clean identity
 
 <div align="center">
 
